@@ -100,7 +100,7 @@ header nav a.activo {
     padding: 0 0 40px;
 }
 
-.categorias h2 {
+.categorias h1 {
     background-color: var(--celeste);
     color: var(--crema);
     text-align: center;
