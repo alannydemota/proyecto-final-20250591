@@ -822,3 +822,17 @@ footer {
         margin: 0 15px 40px;
     }
 }
+
+    
+@media (max-width: 600px) {
+    .mision-vision {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 100% !important;
+        max-width: 420px;
+        box-sizing: border-box;
+    }
