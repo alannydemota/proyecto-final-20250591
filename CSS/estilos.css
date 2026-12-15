@@ -367,29 +367,33 @@ footer {
     border-right: none;
 }
 
+
 /* adaptación de misión y visión para teléfonos */
 
 @media (max-width: 600px) {
 
     .mision-vision {
-        flex-direction: row;
-        gap: 12px;
-        padding: 20px 12px;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px 16px;
+        box-sizing: border-box;
     }
 
     .tarjeta {
-        width: auto;
-        flex: 1;
-        min-width: 0;
-        padding: 20px 12px;
+        width: 100%;
+        max-width: 420px;
+        box-sizing: border-box;
+        padding: 25px 20px;
     }
 
     .tarjeta h2 {
-        font-size: 18px;
+        font-size: 20px;
     }
 
     .tarjeta p {
-        font-size: 13px;
+        font-size: 15px;
+        line-height: 1.6;
     }
 
 /* footer */
