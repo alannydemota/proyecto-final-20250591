@@ -141,6 +141,31 @@ header nav a.activo {
     transform: translateY(-5px);
 }
 
+/* adaptación de misión y visión para teléfonos */
+
+@media (max-width: 600px) {
+
+    .mision-vision {
+        flex-direction: row;
+        gap: 12px;
+        padding: 20px 12px;
+    }
+
+    .tarjeta {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        padding: 20px 12px;
+    }
+
+    .tarjeta h2 {
+        font-size: 18px;
+    }
+
+    .tarjeta p {
+        font-size: 13px;
+    }
+
 /* sección de recomendaciones */
 
 .recomendaciones {
